@@ -1,0 +1,74 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Hobart Parking",
+        "description": "Set up the Hobart Parking integration to monitor parking spots in your configured zones.",
+        "data": {
+          "api_url": "API URL",
+          "update_interval": "Update interval (seconds)"
+        }
+      },
+      "zone_setup": {
+        "title": "Configure Zones",
+        "description": "Configure parking zones to monitor. Zones: {zones}",
+        "data": {
+          "add_zone": "Add a zone"
+        }
+      },
+      "add_zone": {
+        "title": "Add Zone",
+        "description": "Add a new zone for monitoring parking spots.",
+        "data": {
+          "zone_name": "Zone name",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "radius": "Radius (meters)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the API. Please check the URL and your internet connection.",
+      "invalid_api": "The API returned an invalid response. Please verify the API URL.",
+      "invalid_latitude": "Latitude must be between -90 and 90 degrees.",
+      "invalid_longitude": "Longitude must be between -180 and 180 degrees.",
+      "invalid_radius": "Radius must be greater than 0.",
+      "invalid_coordinates": "Invalid coordinates. Please enter valid latitude and longitude values.",
+      "unknown": "An unexpected error occurred. Please try again."
+    },
+    "abort": {
+      "already_configured": "This integration has already been configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update Options",
+        "description": "Update the configuration options for Hobart Parking.",
+        "data": {
+          "update_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "services": {
+    "refresh_data": {
+      "name": "Refresh Parking Data",
+      "description": "Force an immediate refresh of parking spot data from the API"
+    },
+    "set_high_frequency": {
+      "name": "Enable High Frequency Updates", 
+      "description": "Temporarily enable high frequency polling for urgent parking needs",
+      "fields": {
+        "duration": {
+          "name": "Duration",
+          "description": "Duration in seconds to maintain high frequency updates"
+        }
+      }
+    },
+    "reset_frequency": {
+      "name": "Reset Update Frequency",
+      "description": "Reset to normal update frequency"
+    }
+  }
+}

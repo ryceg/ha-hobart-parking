@@ -1,0 +1,27 @@
+# Services for Hobart Parking integration
+
+refresh_data:
+  name: "Refresh Parking Data"
+  description: "Force an immediate refresh of parking spot data from the API"
+  fields: {}
+
+set_high_frequency:
+  name: "Enable High Frequency Updates"
+  description: "Temporarily enable high frequency polling for urgent parking needs"
+  fields:
+    duration:
+      name: "Duration"
+      description: "Duration in seconds to maintain high frequency updates"
+      required: false
+      default: 1800
+      example: 1800
+      selector:
+        number:
+          min: 60
+          max: 7200
+          unit_of_measurement: "seconds"
+
+reset_frequency:
+  name: "Reset Update Frequency"
+  description: "Reset to normal update frequency"
+  fields: {}
