@@ -1,13 +1,13 @@
 {
   "domain": "hobart_parking",
   "name": "Hobart Parking",
-  "codeowners": ["@rhysg"],
+  "codeowners": ["@ryceg"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/rhysg/ha-hobart-parking",
+  "documentation": "https://github.com/ryceg/ha-hobart-parking",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/rhysg/ha-hobart-parking/issues",
+  "issue_tracker": "https://github.com/ryceg/ha-hobart-parking/issues",
   "requirements": ["aiohttp>=3.8.0"],
   "version": "1.0.0"
 }
