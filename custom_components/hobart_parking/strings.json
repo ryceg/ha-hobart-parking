@@ -5,8 +5,7 @@
         "title": "Configure Hobart Parking",
         "description": "Set up the Hobart Parking integration to monitor parking spots in your configured zones.",
         "data": {
-          "api_url": "API URL",
-          "update_interval": "Update interval (seconds)"
+          "update_interval": "Update interval (minutes)"
         }
       },
       "zone_setup": {
@@ -17,8 +16,23 @@
         }
       },
       "add_zone": {
-        "title": "Add Zone",
-        "description": "Add a new zone for monitoring parking spots.",
+        "title": "Zone Selection Method",
+        "description": "Choose how to add a zone. {existing_zones_count} existing zones found.",
+        "data": {
+          "use_existing_zone": "Use existing Home Assistant zone"
+        }
+      },
+      "select_zone": {
+        "title": "Select Existing Zone",
+        "description": "Select a zone from your existing Home Assistant zones.",
+        "data": {
+          "selected_zone": "Zone",
+          "radius": "Override radius (meters, optional)"
+        }
+      },
+      "manual_zone": {
+        "title": "Add Zone Manually",
+        "description": "Add a new zone by entering coordinates manually.",
         "data": {
           "zone_name": "Zone name",
           "latitude": "Latitude",
@@ -34,6 +48,8 @@
       "invalid_longitude": "Longitude must be between -180 and 180 degrees.",
       "invalid_radius": "Radius must be greater than 0.",
       "invalid_coordinates": "Invalid coordinates. Please enter valid latitude and longitude values.",
+      "invalid_zone": "Selected zone is not valid.",
+      "invalid_update_interval": "Update interval must be between 1 and 60 minutes.",
       "unknown": "An unexpected error occurred. Please try again."
     },
     "abort": {
@@ -46,7 +62,7 @@
         "title": "Update Options",
         "description": "Update the configuration options for Hobart Parking.",
         "data": {
-          "update_interval": "Update interval (seconds)"
+          "update_interval": "Update interval (minutes)"
         }
       }
     }

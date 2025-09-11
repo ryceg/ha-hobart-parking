@@ -150,6 +150,11 @@ class HobartParkingSpotSensor(CoordinatorEntity, BinarySensorEntity):
             ATTR_GOOGLE_MAPS: poi.get("googlemaps"),
             ATTR_LAST_UPDATED: poi.get("urbioticalastupdate"),
         }
+        
+        # Add latitude/longitude for map display only if spot is available
+        if len(coordinates) == 2 and self.is_on:
+            attributes["latitude"] = coordinates[1]  # GeoJSON uses [lon, lat]
+            attributes["longitude"] = coordinates[0]
 
         # Add zone information if available
         if zone_info:

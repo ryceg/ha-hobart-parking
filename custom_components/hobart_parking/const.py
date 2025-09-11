@@ -18,7 +18,7 @@ CONF_PARKING_TYPES = "parking_types"
 
 # Default values
 DEFAULT_API_URL = "https://parkmyride.au/api/AzureMapsService/MapData/"
-DEFAULT_UPDATE_INTERVAL = 300  # 5 minutes in seconds
+DEFAULT_UPDATE_INTERVAL = 5  # 5 minutes
 DEFAULT_ZONE_RADIUS = 500  # 500 meters
 DEFAULT_HIGH_FREQ_INTERVAL = 30  # 30 seconds for high frequency mode
 
@@ -59,5 +59,5 @@ MODEL = "ParkMyRide"
 
 # Icons
 ICON_PARKING_AVAILABLE = "mdi:parking"
-ICON_PARKING_UNAVAILABLE = "mdi:parking-off"
+ICON_PARKING_UNAVAILABLE = "mdi:car-clock"
 ICON_PARKING_ACCESSIBILITY = "mdi:wheelchair-accessibility"
